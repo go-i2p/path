@@ -8,8 +8,8 @@ github.com/go-i2p/crypto v0.1.70002-0.20261118201949-96ca77ddd35f h1:6krw9lSJVgl
 github.com/go-i2p/crypto v0.1.70002-0.20261118201949-96ca77ddd35f/go.mod h1:i1aSJTkQPPIXK0+i9IjyIsaVLeG63v7uXkXKFlRO/z4=
 github.com/go-i2p/elgamal v0.1.70001 h1:VJhHyf2k6wXAUvxTGKp+79RdT6XckcldHeXaOks4f9E=
 github.com/go-i2p/elgamal v0.1.70001/go.mod h1:rLYRtKMa6JbkiYzSkJhfu8kYe+Xadq/l4Hr4tryEE8M=
-github.com/go-i2p/go-noise v0.1.70002-0.20261201010652-81acc231d264 h1:iV0wvwZqwJEliGdblJVUlteklS2NYJGm3rPGN1yGBGo=
-github.com/go-i2p/go-noise v0.1.70002-0.20261201010652-81acc231d264/go.mod h1:w1dS3DwBHulSYBIO0bKU+GjciZDIZHvAvI8NXwUonY4=
+github.com/go-i2p/go-noise v0.1.70002-0.20261202050927-b7b53e4a577b h1:SnrFwzkkvc17PyPNszaiJi9G8L3XvN7Xl2wL4Efz6Vo=
+github.com/go-i2p/go-noise v0.1.70002-0.20261202050927-b7b53e4a577b/go.mod h1:3ywn155WI5evJTwDwPidykdvvoGX3u/9gr263ZfiuBE=
 github.com/go-i2p/logger v0.1.70001 h1:t5Nexs02kO6rwzkXQa5YR9wHKYzjVUw2A7e5gNjupgA=
 github.com/go-i2p/logger v0.1.70001/go.mod h1:EO05RdRNr1CEsVV2mYURSF3eVbnkNLrc+na7D4UPVX4=
 github.com/go-i2p/noise v1.1.70001-0.20261118202026-19560feb154e h1:g/jXcyRydEBKvc68163fHolqhlXv+4sO1eZbNDf0uus=
