@@ -7,7 +7,7 @@ go 1.26.8
 require (
 	github.com/go-i2p/common v0.1.70002-0.20261119215643-04ce16da67a0
 	github.com/go-i2p/crypto v0.1.70002-0.20261118201949-96ca77ddd35f
-	github.com/go-i2p/go-noise v0.1.70002-0.20261203194127-acb7e881b62a
+	github.com/go-i2p/go-noise v0.1.70002-0.20261209031643-61a22f6bb772
 	github.com/go-i2p/logger v0.1.70001
 	github.com/samber/oops v1.23.1
 	github.com/stretchr/testify v1.12.1
